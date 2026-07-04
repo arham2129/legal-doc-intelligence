@@ -1,0 +1,54 @@
+# Core
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.27,<1.0
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0,<3.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy[asyncio]>=2.0,<3.0
+asyncpg>=0.29,<1.0
+psycopg2-binary>=2.9,<3.0
+alembic>=1.13,<2.0
+pgvector>=0.3,<1.0
+
+# Auth
+PyJWT>=2.8,<3.0
+bcrypt>=4.0,<5.0
+
+# AI / ML
+google-genai>=1.0,<2.0
+faiss-cpu>=1.7,<2.0
+rank-bm25>=0.2,<1.0
+# NOTE: torch is intentionally pre-installed as CPU-only in the Dockerfile
+# (--index-url https://download.pytorch.org/whl/cpu) BEFORE this file is
+# processed. This prevents pip from pulling 3.5 GB of NVIDIA CUDA wheels
+# that sentence-transformers would otherwise resolve automatically.
+sentence-transformers>=2.2,<4.0
+
+# Task Queue
+celery[redis]>=5.3,<6.0
+redis>=5.0,<6.0
+
+# OCR
+pytesseract>=0.3,<1.0
+Pillow>=10.0,<12.0
+google-cloud-documentai>=2.20,<3.0
+PyMuPDF>=1.23,<2.0
+pdf2image>=1.16,<2.0
+
+# HTTP Client
+httpx>=0.27,<1.0
+
+# Utilities
+tiktoken>=0.6,<1.0
+structlog>=24.0,<26.0
+
+# Testing
+pytest>=8.0,<9.0
+pytest-asyncio>=0.23,<1.0
+
+# Validation
+email-validator>=2.1.0
+
+filelock>=3.13,<4.0

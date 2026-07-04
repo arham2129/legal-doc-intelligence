@@ -1,0 +1,101 @@
+# ============================================
+# Legal Document Intelligence Platform
+# ============================================
+
+# ----------------------------
+# Environment variables
+# ----------------------------
+.env
+.env.*
+**/.env.local
+!.env.example
+!.env.example.local
+
+# ----------------------------
+# Node.js
+# ----------------------------
+node_modules/
+**/node_modules/
+.npm
+
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.python-version
+
+.venv/
+venv/
+env/
+ENV/
+
+# ----------------------------
+# Build outputs
+# ----------------------------
+.next/
+**/.next/
+
+dist/
+**/dist/
+
+build/
+out/
+
+*.tsbuildinfo
+*.egg-info/
+
+# ----------------------------
+# Turborepo / Cache
+# ----------------------------
+.turbo/
+.pytest_cache/
+.mypy_cache/
+.cache/
+.eslintcache
+
+# ----------------------------
+# Coverage
+# ----------------------------
+.coverage
+coverage/
+htmlcov/
+
+# ----------------------------
+# Data (generated at runtime)
+# ----------------------------
+data/faiss_index/*.index
+data/uploads/*
+data/benchmark_results.json
+
+!data/faiss_index/.gitkeep
+!data/uploads/.gitkeep
+
+# ----------------------------
+# Databases
+# ----------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# ----------------------------
+# Docker
+# ----------------------------
+pg_data/
+redis_data/
+
+# ----------------------------
+# IDE
+# ----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------
+# Operating System
+# ----------------------------
+.DS_Store
+Thumbs.db
