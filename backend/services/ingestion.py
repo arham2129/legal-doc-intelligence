@@ -357,8 +357,9 @@ def ingest_document(self, document_id: str) -> dict:
             document_id=document_id,
             error=str(e),
         )
-        # Mark as failed
+        # Discard partial work and recover from a failed flush before updating status.
         try:
+            session.rollback()
             session.execute(
                 update(Document)
                 .where(Document.id == document_id)
